@@ -8,10 +8,10 @@
         "ib_sf7cr6": 0,
         "other": 1,
         "pl_sf6cr8": 0,
-        "sf7cr5": 36,
+        "sf7cr5": 33,
         "sf7cr8": 0,
-        "sf8cr5": 30,
-        "sf8cr8": 807
+        "sf8cr5": 35,
+        "sf8cr8": 805
       },
       "total": 875
     },
@@ -25,10 +25,10 @@
         "pl_sf6cr8": 0,
         "sf7cr5": 2,
         "sf7cr8": 0,
-        "sf8cr5": 115,
-        "sf8cr8": 659
+        "sf8cr5": 106,
+        "sf8cr8": 671
       },
-      "total": 782
+      "total": 785
     },
     "BG": {
       "buckets": {
@@ -40,10 +40,10 @@
         "pl_sf6cr8": 0,
         "sf7cr5": 0,
         "sf7cr8": 0,
-        "sf8cr5": 24,
-        "sf8cr8": 199
+        "sf8cr5": 16,
+        "sf8cr8": 227
       },
-      "total": 223
+      "total": 243
     },
     "CH": {
       "buckets": {
@@ -55,14 +55,14 @@
         "pl_sf6cr8": 0,
         "sf7cr5": 0,
         "sf7cr8": 0,
-        "sf8cr5": 35,
-        "sf8cr8": 859
+        "sf8cr5": 36,
+        "sf8cr8": 860
       },
-      "total": 894
+      "total": 896
     },
     "CZ": {
       "buckets": {
-        "cz_narrow": 933,
+        "cz_narrow": 928,
         "eu433": 1,
         "eu_dep": 0,
         "ib_sf7cr6": 0,
@@ -73,7 +73,7 @@
         "sf8cr5": 0,
         "sf8cr8": 3
       },
-      "total": 944
+      "total": 939
     },
     "DE": {
       "buckets": {
@@ -81,14 +81,14 @@
         "eu433": 11,
         "eu_dep": 16,
         "ib_sf7cr6": 0,
-        "other": 58,
+        "other": 52,
         "pl_sf6cr8": 0,
-        "sf7cr5": 218,
+        "sf7cr5": 234,
         "sf7cr8": 166,
-        "sf8cr5": 1235,
-        "sf8cr8": 7181
+        "sf8cr5": 1345,
+        "sf8cr8": 7072
       },
-      "total": 8888
+      "total": 8899
     },
     "DK": {
       "buckets": {
@@ -101,9 +101,9 @@
         "sf7cr5": 0,
         "sf7cr8": 0,
         "sf8cr5": 11,
-        "sf8cr8": 921
+        "sf8cr8": 922
       },
-      "total": 936
+      "total": 937
     },
     "EE": {
       "buckets": {
@@ -123,17 +123,17 @@
     "ES": {
       "buckets": {
         "cz_narrow": 0,
-        "eu433": 13,
+        "eu433": 12,
         "eu_dep": 5,
-        "ib_sf7cr6": 391,
+        "ib_sf7cr6": 389,
         "other": 4,
         "pl_sf6cr8": 0,
         "sf7cr5": 22,
         "sf7cr8": 0,
         "sf8cr5": 26,
-        "sf8cr8": 214
+        "sf8cr8": 224
       },
-      "total": 675
+      "total": 682
     },
     "FI": {
       "buckets": {
@@ -161,9 +161,9 @@
         "sf7cr5": 0,
         "sf7cr8": 0,
         "sf8cr5": 128,
-        "sf8cr8": 1797
+        "sf8cr8": 1801
       },
-      "total": 1947
+      "total": 1951
     },
     "GB": {
       "buckets": {
@@ -171,14 +171,14 @@
         "eu433": 1,
         "eu_dep": 21,
         "ib_sf7cr6": 0,
-        "other": 59,
+        "other": 47,
         "pl_sf6cr8": 0,
         "sf7cr5": 0,
         "sf7cr8": 0,
-        "sf8cr5": 648,
-        "sf8cr8": 2944
+        "sf8cr5": 647,
+        "sf8cr8": 2959
       },
-      "total": 3673
+      "total": 3675
     },
     "GR": {
       "buckets": {
@@ -206,9 +206,9 @@
         "sf7cr5": 0,
         "sf7cr8": 0,
         "sf8cr5": 3,
-        "sf8cr8": 46
+        "sf8cr8": 48
       },
-      "total": 50
+      "total": 52
     },
     "HU": {
       "buckets": {
@@ -218,12 +218,12 @@
         "ib_sf7cr6": 0,
         "other": 1,
         "pl_sf6cr8": 0,
-        "sf7cr5": 153,
+        "sf7cr5": 151,
         "sf7cr8": 0,
         "sf8cr5": 0,
-        "sf8cr8": 10
+        "sf8cr8": 13
       },
-      "total": 165
+      "total": 166
     },
     "IE": {
       "buckets": {
@@ -250,10 +250,10 @@
         "pl_sf6cr8": 0,
         "sf7cr5": 0,
         "sf7cr8": 0,
-        "sf8cr5": 96,
-        "sf8cr8": 988
+        "sf8cr5": 108,
+        "sf8cr8": 981
       },
-      "total": 1118
+      "total": 1123
     },
     "LT": {
       "buckets": {
@@ -266,9 +266,9 @@
         "sf7cr5": 1,
         "sf7cr8": 0,
         "sf8cr5": 1,
-        "sf8cr8": 274
+        "sf8cr8": 272
       },
-      "total": 276
+      "total": 274
     },
     "LU": {
       "buckets": {
@@ -280,10 +280,10 @@
         "pl_sf6cr8": 0,
         "sf7cr5": 0,
         "sf7cr8": 0,
-        "sf8cr5": 5,
-        "sf8cr8": 110
+        "sf8cr5": 8,
+        "sf8cr8": 108
       },
-      "total": 115
+      "total": 116
     },
     "LV": {
       "buckets": {
@@ -308,12 +308,12 @@
         "ib_sf7cr6": 1,
         "other": 9,
         "pl_sf6cr8": 0,
-        "sf7cr5": 1969,
-        "sf7cr8": 57,
-        "sf8cr5": 38,
-        "sf8cr8": 428
+        "sf7cr5": 1961,
+        "sf7cr8": 61,
+        "sf8cr5": 42,
+        "sf8cr8": 425
       },
-      "total": 2533
+      "total": 2530
     },
     "NO": {
       "buckets": {
@@ -325,10 +325,10 @@
         "pl_sf6cr8": 0,
         "sf7cr5": 0,
         "sf7cr8": 0,
-        "sf8cr5": 104,
-        "sf8cr8": 231
+        "sf8cr5": 100,
+        "sf8cr8": 241
       },
-      "total": 337
+      "total": 343
     },
     "PL": {
       "buckets": {
@@ -337,28 +337,28 @@
         "eu_dep": 6,
         "ib_sf7cr6": 1,
         "other": 27,
-        "pl_sf6cr8": 405,
+        "pl_sf6cr8": 404,
         "sf7cr5": 14,
         "sf7cr8": 1,
-        "sf8cr5": 74,
-        "sf8cr8": 2669
+        "sf8cr5": 66,
+        "sf8cr8": 2677
       },
-      "total": 3200
+      "total": 3199
     },
     "PT": {
       "buckets": {
         "cz_narrow": 0,
-        "eu433": 159,
+        "eu433": 141,
         "eu_dep": 0,
-        "ib_sf7cr6": 522,
+        "ib_sf7cr6": 542,
         "other": 1,
         "pl_sf6cr8": 0,
-        "sf7cr5": 55,
+        "sf7cr5": 50,
         "sf7cr8": 0,
         "sf8cr5": 0,
         "sf8cr8": 3
       },
-      "total": 740
+      "total": 737
     },
     "RO": {
       "buckets": {
@@ -370,10 +370,10 @@
         "pl_sf6cr8": 0,
         "sf7cr5": 0,
         "sf7cr8": 0,
-        "sf8cr5": 27,
-        "sf8cr8": 229
+        "sf8cr5": 21,
+        "sf8cr8": 247
       },
-      "total": 260
+      "total": 272
     },
     "SE": {
       "buckets": {
@@ -385,10 +385,10 @@
         "pl_sf6cr8": 0,
         "sf7cr5": 0,
         "sf7cr8": 0,
-        "sf8cr5": 50,
-        "sf8cr8": 815
+        "sf8cr5": 53,
+        "sf8cr8": 817
       },
-      "total": 865
+      "total": 870
     },
     "SI": {
       "buckets": {
@@ -413,12 +413,12 @@
         "ib_sf7cr6": 0,
         "other": 0,
         "pl_sf6cr8": 0,
-        "sf7cr5": 346,
+        "sf7cr5": 347,
         "sf7cr8": 0,
         "sf8cr5": 1,
-        "sf8cr8": 14
+        "sf8cr8": 17
       },
-      "total": 367
+      "total": 371
     },
     "UA": {
       "buckets": {
@@ -437,6 +437,6 @@
     }
   },
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T00:16:27.492465+00:00",
-  "total_repeaters": 30986
+  "generated_at": "2026-12-16T15:19:51.813147+00:00",
+  "total_repeaters": 31058
 }
